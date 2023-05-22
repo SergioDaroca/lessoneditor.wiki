@@ -1,6 +1,6 @@
 # Code base update work-in-progress by Sergio Daroca 5.23
 
-**All your base are belong to us**All your base are belong to us
+**All your base are belong to us**
 
 This documentation refers to this pull request: [https://github.com/kodeklubben/lessoneditor/compare/main...SergioDaroca:lessoneditor:libraryUpdates](https://github.com/kodeklubben/lessoneditor/compare/main...SergioDaroca:lessoneditor:libraryUpdates)
 
