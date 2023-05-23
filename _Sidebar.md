@@ -7,7 +7,7 @@
   * [tasksRunners changed in NX](https://github.com/SergioDaroca/lessoneditor/wiki/tasksRunners-changed-in-NX)
   * [package.json all libraries updated to latest](https://github.com/SergioDaroca/lessoneditor/wiki/package.json---all-libraries-updated-to-latest)
   * [TODO](https://github.com/SergioDaroca/lessoneditor/wiki/TODO)
-
+  * [Cherry picked commits from main and started to study the webpack 5 and polyfills errors](https://github.com/SergioDaroca/lessoneditor/wiki/Cherry-picked-commits-from-main-and-started-to-study-the-webpack-5-and-polyfills-errors)
 
 
 
