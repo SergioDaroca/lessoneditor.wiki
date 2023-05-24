@@ -10,4 +10,4 @@
   * [Cherry picked commits from main and started to study the webpack 5 and polyfills errors](https://github.com/SergioDaroca/lessoneditor/wiki/Cherry-picked-commits-from-main-and-started-to-study-the-webpack-5-and-polyfills-errors)
   *  [NX Successfully ran target build for 3 projects (12s)](https://github.com/SergioDaroca/lessoneditor/wiki/NX---Successfully-ran-target-build-for-3-projects-(12s))
   * [IT WORKS!](https://github.com/SergioDaroca/lessoneditor/wiki/IT-WORKS)
-
+  * [NESTBACKEND build errors corrected](https://github.com/SergioDaroca/lessoneditor/wiki/npm-run-build-nestbackend-threw-11-errors)
