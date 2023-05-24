@@ -1,4 +1,4 @@
-* All builds and runs without errors -must perhaps document that **docker desktop must be running** for the **docker-compose up --build** to work,
+* All builds and runs without errors -must perhaps document that **docker desktop must be running** for the **docker-compose up --build** to work, also, document how to stop/restart all dev servers/docker etc...
 
 * but **http://localhost:4200** redirects to:
 **http://localhost:4200/api/auth/login/** ---> **Error occurred while trying to proxy: localhost:4200/api/auth/login/**
