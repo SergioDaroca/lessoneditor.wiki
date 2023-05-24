@@ -16,3 +16,7 @@ and the terminal shows this error:
 <e> [webpack-dev-server] [HPM] Error occurred while proxying request localhost:4200/api/auth/callback?code=e51dd588d79d54861126 to http://localhost:8080/ [ECONNRESET] (https://nodejs.org/api/errors.html#errors_common_system_errors)
 
 * Might have to do with the change to logOut() in **apps/nestbackend/src/auth/auth.controller.ts** ???
+
+> lessoneditor@0.0.0 start-nestbackend thhrows ERROR:
+node_modules/typeorm/query-builder/SoftDeleteQueryBuilder.js:287
+            throw new MissingDeleteDateColumnError_1.MissingDeleteDateColumnError(metadata);
