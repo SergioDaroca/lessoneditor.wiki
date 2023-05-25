@@ -22,5 +22,6 @@ See breaking changes here https://github.com/typeorm/typeorm/releases/tag/0.3.0
 
 
 
-* ideas
-https://blog.atomrc.dev/p/typescript-library-compilation-2023/
+* might help:
+
+https://hardik-sheth.medium.com/are-you-stuck-working-with-typeorm-0-3-0-167da8bb56cd
