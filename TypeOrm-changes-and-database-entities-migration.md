@@ -25,3 +25,7 @@ See breaking changes here https://github.com/typeorm/typeorm/releases/tag/0.3.0
 * might help:
 
 https://hardik-sheth.medium.com/are-you-stuck-working-with-typeorm-0-3-0-167da8bb56cd
+
+
+# querystring deprecated
+https://www.linkedin.com/pulse/how-migrate-from-querystring-urlsearchparams-nodejs-vladim%C3%ADr-gorej/
